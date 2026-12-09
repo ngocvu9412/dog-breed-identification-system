@@ -44,10 +44,14 @@ environment (glm-5.3 via https://ollama.com/v1).
 
 - Classifier: 5 Wikipedia breed photos, 4/5 top-1 (husky top-2 behind the
   husky-type 'Eskimo dog' class), all predictions in the dog range.
-- Retrieval: recall@5 = 1.000, MRR = 0.820 on the 20-gold set.
-- Generation: faithfulness 10/10 sample (dash-normalized span matching;
-  honest abstention counts against, corpus gaps get fixed, not prompted around).
-- Tests: 8/8 pass (`python -m pytest -q tests/`).
+- Retrieval: recall@5 = 1.000, MRR = 0.857 on the 20-gold set.
+- Generation: faithfulness 1.000 (20/20 gold facts present in answers).
+- Failure behavior (eval7 negative set): off-topic abstention 1.00 (5/5),
+  missing-breed coverage gate, generation-down degrades to raw docs,
+  bad-image clean error. Missing-breed question-only queries overlap the
+  positive confidence band — documented limit; the LLM's own abstention
+  over irrelevant context is the second line of defense (verified live).
+- Tests: 10/10 pass (`python -m pytest -q tests/`).
 
 ## Known limits
 
