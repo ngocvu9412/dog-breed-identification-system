@@ -63,6 +63,56 @@ def test_label_to_slug_mapping():
     slugs = {p.breed for p in parents}
     mapped = {s for s in LABEL_TO_SLUG.values() if s}
     assert mapped <= slugs, mapped - slugs
+    # M7 coverage-gate precondition: unmapped labels exist as dog classes
+    # and must yield slug None (Prediction.slug property covers the rest)
+    for label in ("malinois", "chow", "papillon"):
+        assert label not in LABEL_TO_SLUG or LABEL_TO_SLUG[label] is None
+
+
+def test_retriever_confidence_gate():
+    """M7: off-topic queries must be diagnosable below the dense floor."""
+    import numpy as np
+    import retriever as ret_mod
+
+    class FakeEncoder:
+        """Deterministic toy embeddings via one-hot directions:
+        texts containing 'pug' -> e1, 'france' -> e2, anything else -> e3.
+        Cosine is direction-only, so orthogonal buckets score 0."""
+
+        def encode(self, texts, return_dense=True, return_sparse=True,
+                   return_colbert_vecs=True):
+            out = {"dense_vecs": [], "lexical_weights": [], "colbert_vecs": []}
+            for t in texts:
+                low = t.lower()
+                dim = 1 if "pug" in low else (2 if "france" in low else 3)
+                vec = np.zeros(8)
+                vec[dim] = 1.0
+                out["dense_vecs"].append(vec)
+                out["lexical_weights"].append({})
+                out["colbert_vecs"].append(np.array([[0.1] * 8]))
+            out["dense_vecs"] = np.array(out["dense_vecs"])
+            return out
+
+    ret_mod.get_encoder = lambda: FakeEncoder()
+    r = ret_mod.BreedRetriever()
+    results, diag = r.search_with_confidence("tell me about the pug", top_k=3)
+    assert diag == "ok"
+    results, diag = r.search_with_confidence("what is the capital of France?", top_k=3)
+    assert diag == "off_topic"
+
+
+def test_generation_retry_and_error():
+    """M7: unreachable API -> GenerationError, not urllib crash."""
+    import generator
+    from corpus import ParentChunk
+    generator.BASE_URL = "https://127.0.0.1:9/v1"  # unroutable port
+    fake = [(0.9, ParentChunk(breed="pug", section="Health",
+                              text="Brachycephalic."))]
+    try:
+        generator.generate("test?", fake, timeout=2, retries=2, backoff=0.1)
+        assert False, "GenerationError not raised"
+    except generator.GenerationError:
+        pass
 
 
 def test_prediction_dog_flag():

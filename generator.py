@@ -49,8 +49,17 @@ def build_prompt(question, retrieved):
     )
 
 
-def generate(question, retrieved, timeout=120):
-    """Call glm-5.3 and return (answer_text, citations_used)."""
+def generate(question, retrieved, timeout=120, retries=3, backoff=2.0):
+    """Call glm-5.3 and return (answer_text, citations_used).
+
+    Retries with exponential backoff on transient network/API errors
+    (URLError, HTTP 5xx, HTTP 429). Raises GenerationError after the last
+    attempt so the caller can degrade gracefully (show retrieved docs raw).
+    """
+    import re as _re
+    import time as _time
+    import urllib.error
+
     prompt = build_prompt(question, retrieved)
     payload = json.dumps({
         "model": MODEL,
@@ -60,19 +69,37 @@ def generate(question, retrieved, timeout=120):
         ],
         "temperature": 0.1,
     }).encode("utf-8")
-    req = urllib.request.Request(
-        BASE_URL + "/chat/completions",
-        data=payload,
-        headers={"Content-Type": "application/json",
-                 "Authorization": f"Bearer {_api_key()}"},
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        body = json.load(r)
-    answer = body["choices"][0]["message"]["content"]
-    import re
-    cites = sorted({int(m) for m in re.findall(r"\[(\d+)\]", answer)})
-    return answer, cites
+
+    last_err = None
+    for attempt in range(1, retries + 1):
+        req = urllib.request.Request(
+            BASE_URL + "/chat/completions",
+            data=payload,
+            headers={"Content-Type": "application/json",
+                     "Authorization": f"Bearer {_api_key()}"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                body = json.load(r)
+            answer = body["choices"][0]["message"]["content"]
+            cites = sorted({int(m) for m in _re.findall(r"\[(\d+)\]", answer)})
+            return answer, cites
+        except (urllib.error.URLError, urllib.error.HTTPError) as e:
+            last_err = e
+            status = getattr(e, "code", None)
+            # don't retry non-transient client errors (except 429)
+            if status and 400 <= status < 500 and status != 429:
+                raise GenerationError(f"API rejected the request: {e}") from e
+            if attempt < retries:
+                wait = backoff * (2 ** (attempt - 1))
+                print(f"[generate] attempt {attempt} failed ({e}); retrying in {wait:.0f}s")
+                _time.sleep(wait)
+    raise GenerationError(f"generation failed after {retries} attempts: {last_err}")
+
+
+class GenerationError(Exception):
+    """Raised when the LLM backend is unreachable/failing after retries."""
 
 
 if __name__ == "__main__":

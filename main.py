@@ -5,6 +5,7 @@
     python main.py --ask "do huskies shed?"      # retrieve only (no image)
 """
 import argparse
+import os
 import sys
 
 
@@ -13,7 +14,14 @@ def run(image=None, ask=None, top_k=5, candidates=3):
     breed_slug = None
     if image:
         from classifier import classify_breed
-        dog_preds, diagnosis = classify_breed(image, top_k=candidates)
+        if not os.path.exists(image):
+            print(f"error: image not found: {image}")
+            return 1
+        try:
+            dog_preds, diagnosis = classify_breed(image, top_k=candidates)
+        except Exception as e:
+            print(f"error: could not read image: {e}")
+            return 1
         print("== breed classification ==")
         for p in dog_preds:
             print(f"  {p.score:.3f}  {p.label}" + ("  *" if p.slug else ""))
@@ -26,8 +34,12 @@ def run(image=None, ask=None, top_k=5, candidates=3):
         top1 = dog_preds[0]
         breed_slug = top1.slug
         if not breed_slug:
-            print(f"breed '{top1.label}' has no doc in the corpus; "
-                  "asking without breed filter.")
+            # COVERAGE GATE: the classifier knows this breed, the corpus
+            # doesn't — promise nothing instead of answering about the
+            # wrong breed's docs
+            print(f"identified: {top1.label} — but this breed has no doc in "
+                  "the corpus. I can name it, not answer questions about it.")
+            breed_slug = None
         else:
             print(f"identified: {top1.label} -> {breed_slug}")
         print()
@@ -35,17 +47,35 @@ def run(image=None, ask=None, top_k=5, candidates=3):
     # retrieve + generate if there is a question
     if ask:
         from retriever import BreedRetriever
-        from generator import generate
+        from generator import generate, GenerationError
         r = BreedRetriever()
         # if we know the breed, restrict retrieval to that breed's docs —
         # the answer must be about THAT dog, not generic matches
-        ranked = r.search(ask, top_k=top_k, breed=breed_slug)
+        ranked, retrieval_diag = r.search_with_confidence(ask, top_k=top_k, breed=breed_slug)
         print("== retrieved context ==")
         for s, p in ranked:
             print(f"  [{s:.3f}] {p.source}")
         print()
+        if retrieval_diag == "off_topic":
+            # OFF-TOPIC GATE: nothing in the corpus matches this query —
+            # abstain before paying an LLM call
+            print("== answer ==")
+            print("This question doesn't match anything in my dog-breed "
+                  "knowledge base, so I won't guess. Ask me about the 23 "
+                  "breeds I have docs for (temperament, health, grooming, "
+                  "exercise).")
+            return 0
         print("== answer ==")
-        answer, cites = generate(ask, ranked)
+        try:
+            answer, cites = generate(ask, ranked)
+        except GenerationError as e:
+            # DEGRADED MODE: the LLM is down — the retrieval still worked,
+            # so show the raw docs instead of crashing
+            print(f"[generation unavailable: {e}]")
+            print("Showing the retrieved breed documentation instead:")
+            for n, (_, p) in enumerate(ranked, start=1):
+                print(f"\n[{n}] {p.source}\n{p.text}")
+            return 1
         print(answer)
         print()
         print("sources: " + ", ".join(

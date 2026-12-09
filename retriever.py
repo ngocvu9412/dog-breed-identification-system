@@ -64,10 +64,17 @@ def fuse_scores(dense, sparse, colbert):
 class BreedRetriever:
     """Index the corpus children once; answer queries with parent sections."""
 
+    # raw dense cosine below this = query likely off-corpus (see eval7.py:
+    # positives bottom at 0.547, off-topic bottoms at 0.44; dog-questions
+    # about missing breeds overlap the positive band and are caught by the
+    # coverage gate instead)
+    DENSE_CONFIDENCE_FLOOR = 0.50
+
     def __init__(self, docs_dir=None):
         self.parents = build_index(docs_dir) if docs_dir else build_index()
         self.children = []       # flat child texts
         self.child_owner = []    # parent index per child
+        self.known_breeds = {p.breed for p in self.parents}
         for pi, p in enumerate(self.parents):
             for c in p.children:
                 self.children.append(c)
@@ -107,6 +114,29 @@ class BreedRetriever:
             if len(results) >= top_k:
                 break
         return results
+
+    def search_with_confidence(self, query, top_k=5, breed=None):
+        """search() + a retrieval-confidence diagnosis.
+
+        Returns (results, diagnosis) where diagnosis is:
+          'ok'      — top raw dense cosine >= DENSE_CONFIDENCE_FLOOR
+          'off_topic' — everything scores below the floor: the corpus has
+                      nothing for this query; abstain before paying an LLM call.
+        The floor was calibrated on gold vs negative probe distributions.
+        """
+        results = self.search(query, top_k=top_k, breed=breed)
+        enc = get_encoder()
+        q = enc.encode([query], return_dense=True, return_sparse=True,
+                       return_colbert_vecs=True)
+        dense = _dense_scores(q["dense_vecs"], self.out["dense_vecs"])
+        if breed:
+            mask = [i for i, pi in enumerate(self.child_owner)
+                    if self.parents[pi].breed == breed]
+            best = float(dense[0][mask].max()) if mask else 0.0
+        else:
+            best = float(dense[0].max())
+        diag = "ok" if best >= self.DENSE_CONFIDENCE_FLOOR else "off_topic"
+        return results, diag
 
 
 def demo():
