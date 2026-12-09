@@ -13,8 +13,8 @@ breed with RAG — every answer grounded in the breed's own documentation.
 
 ## Quick start
 
-    python main.py --image poc/images/German_Shepherd.jpg --ask "how much exercise?"
-    python main.py --image poc/images/Pug.jpg                  # classify only
+    python main.py --image images/german_shepherd.jpg --ask "how much exercise?"
+    python main.py --image images/pug.jpg                  # classify only
     python main.py --ask "do huskies shed a lot?"              # retrieve only
 
 Setup: `pip install -r requirements.txt` + `OLLAMA_API_KEY` in the

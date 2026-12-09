@@ -6,13 +6,10 @@ __pycache__/
 # eval artifacts (regenerable)
 eval_report.json
 _answer_eval.log
+eval7_report.json
 
 # model caches if local
 .cache/
 
-# keep poc images and docs: they are part of the repo
-# docs not part of the runtime (user: only the necessary parts)
-EXPLAINED.md
-PLAN.md
-poc/m1_classifier_poc.py
-eval7_report.json
+# meta docs stay local (user: only the necessary parts on GitHub)
+ANALYSIS.md

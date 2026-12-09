@@ -100,7 +100,7 @@ def eval_missing_breed_questions():
 def eval_bad_image():
     """CLI on a nonexistent image path: must exit 1 with a clean error."""
     r = subprocess.run(
-        [sys.executable, "main.py", "--image", "poc/images/NO_SUCH_FILE.jpg"],
+        [sys.executable, "main.py", "--image", "images/NO_SUCH_FILE.jpg"],
         capture_output=True, text=True, timeout=120,
     )
     clean = (r.returncode == 1

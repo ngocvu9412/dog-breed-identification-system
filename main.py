@@ -1,6 +1,6 @@
 """M6: CLI — photo in, grounded answer out.
 
-    python main.py --image poc/images/German_Shepherd.jpg --ask "how much exercise?"
+    python main.py --image images/german_shepherd.jpg --ask "how much exercise?"
     python main.py --image photo.jpg            # classify only
     python main.py --ask "do huskies shed?"      # retrieve only (no image)
 """
