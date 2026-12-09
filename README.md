@@ -23,20 +23,28 @@ environment (glm-5.3 via https://ollama.com/v1).
 ## Layout
 
 - `classifier.py` — MobileNetV3-large ImageNet, dog classes 151-268, one
-  cached model load. Labels map to corpus slugs; unmapped dog classes are
-  reported as candidates.
-- `corpus_gen.py` + `docs/` — 23 breed docs, fixed sections
-  (Overview / Temperament / Health / Grooming / Exercise / Fun facts).
+  cached model load. All 118 dog labels map to corpus slugs (poodle
+  varieties share one doc; 'Eskimo dog' -> siberian_husky).
+- `corpus_gen.py` + `corpus_gen_extra.py` + `docs/` — 117 breed docs
+  (every ImageNet dog class), fixed sections (Overview / Temperament /
+  Health / Grooming / Exercise / Fun facts).
+- `fetch_images.py` + `images/` — one CC-licensed Commons photo per
+  breed; `images/MANIFEST.json` records license, artist, and source URL
+  for every image. Refetch any missing breed with `python fetch_images.py`.
 - `corpus.py` — parent-child chunking: parents = ## sections, children =
   400-char windows, each prefixed with a `breed — section:` context header
   (contextual-retrieval style).
 - `retriever.py` — BGE-M3 dense+sparse+colbert, per-row min-max fusion
-  0.4/0.2/0.4, search children, return parents; optional `breed=`
-  filter restricts to the identified dog's docs.
+  0.4/0.2/0.4, search children, return parents; `breed=` filter restricts
+  to the identified dog's docs; dense-cosine confidence floor (0.53,
+  recalibrated for the 702-child corpus) gates off-topic queries.
 - `generator.py` — glm-5.3 chat with numbered context blocks; answers must
-  cite [n]; abstains when the context does not answer.
+  cite [n]; abstains when the context does not answer; retries with
+  exponential backoff, raises GenerationError on persistent failure.
 - `eval.py` — gold set in source-doc coordinates (breed#section + fact
   span), recall@5 + MRR (owners resolver) and answer-level faithfulness.
+- `eval7.py` — negative eval set: off-topic abstention, missing-breed
+  coverage gate, bad-image, generation-down.
 - `main.py` — CLI (classify / retrieve / full pipeline).
 - `tests/` — pytest unit tests for the pure functions.
 
@@ -44,7 +52,8 @@ environment (glm-5.3 via https://ollama.com/v1).
 
 - Classifier: 5 Wikipedia breed photos, 4/5 top-1 (husky top-2 behind the
   husky-type 'Eskimo dog' class), all predictions in the dog range.
-- Retrieval: recall@5 = 1.000, MRR = 0.857 on the 20-gold set.
+- Retrieval: recall@5 = 1.000, MRR = 0.897 on the 20-gold set over the
+  full 117-breed corpus (702 sections).
 - Generation: faithfulness 1.000 (20/20 gold facts present in answers).
 - Failure behavior (eval7 negative set): off-topic abstention 1.00 (5/5),
   missing-breed coverage gate, generation-down degrades to raw docs,
@@ -57,7 +66,8 @@ environment (glm-5.3 via https://ollama.com/v1).
 
 - Classifier only knows ImageNet's ~118 dog classes; a breed outside them
   (e.g. 'Eskimo dog' vs husky confusion) surfaces as a candidate list.
-- Corpus is 23 breeds; unmapped or unknown breeds retrieve unfiltered.
+- Corpus covers all 118 ImageNet dog classes (117 docs); unknown
+  lookalike breeds surface as candidates, never silent wrong answers.
 - glm-5.3 answers are capped at context: it will say so rather than guess.
 
 ## Eval

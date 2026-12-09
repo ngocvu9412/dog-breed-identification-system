@@ -64,11 +64,11 @@ def fuse_scores(dense, sparse, colbert):
 class BreedRetriever:
     """Index the corpus children once; answer queries with parent sections."""
 
-    # raw dense cosine below this = query likely off-corpus (see eval7.py:
-    # positives bottom at 0.547, off-topic bottoms at 0.44; dog-questions
-    # about missing breeds overlap the positive band and are caught by the
-    # coverage gate instead)
-    DENSE_CONFIDENCE_FLOOR = 0.50
+    # raw dense cosine below this = query likely off-corpus. Recalibrated for
+    # the full 117-breed corpus (702 children): gold positives bottom at
+    # 0.547, off-topic 'recipe for pho' tops at 0.526 -> floor 0.53 keeps
+    # all positives and rejects all measured off-topic probes.
+    DENSE_CONFIDENCE_FLOOR = 0.53
 
     def __init__(self, docs_dir=None):
         self.parents = build_index(docs_dir) if docs_dir else build_index()

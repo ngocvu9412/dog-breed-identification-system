@@ -1,0 +1,45 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 2121.26it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 17248.35it/s]
+pre tokenize:   0%|          | 0/3 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 3/3 [00:00<00:00, 161.19it/s]
+Inference Embeddings:   0%|          | 0/3 [00:00<?, ?it/s]Inference Embeddings:  33%|███▎      | 1/3 [00:51<01:42, 51.37s/it]Inference Embeddings:  67%|██████▋   | 2/3 [01:15<00:35, 35.52s/it]Inference Embeddings: 100%|██████████| 3/3 [01:27<00:00, 24.74s/it]Inference Embeddings: 100%|██████████| 3/3 [01:27<00:00, 29.23s/it]
+[retriever] indexed 702 children over 702 parents
+== retrieval eval (owners resolver, gold in source-doc coords) ==
+  hit@1   how much exercise does a golden retriever need?      -> golden_retriever.md#Exercise
+  hit@1   common health problems in dachshunds                 -> dachshund.md#Health
+  hit@1   how often should I brush a poodle's coat             -> poodle.md#Grooming
+  hit@1   what health issues affect french bulldogs            -> french_bulldog.md#Health
+  hit@1   are border collies good with children                -> border_collie.md#Temperament
+  hit@5   do huskies shed a lot                                -> siberian_husky.md#Overview
+  hit@1   how long do chihuahuas live                          -> chihuahua.md#Health
+  hit@4   is a rottweiler a good family dog                    -> rottweiler.md#Overview
+  hit@1   do pugs have breathing problems                      -> pug.md#Health
+  hit@1   how much grooming does a shih tzu need               -> shih_tzu.md#Grooming
+  hit@1   what were pomeranians bred for                       -> pomeranian.md#Overview
+  hit@1   can great danes run long distances                   -> great_dane.md#Exercise
+  hit@1   are beagles easy to train                            -> beagle.md#Temperament
+  hit@1   how big do german shepherds get                      -> german_shepherd.md#Overview
+  hit@1   do yorkshire terriers shed                           -> yorkshire_terrier.md#Overview
+  hit@1   what group is the boston terrier in                  -> boston_terrier.md#Overview
+  hit@1   how much exercise does a dobermann need daily        -> dobermann.md#Exercise
+  hit@1   are australian shepherds smart                       -> australian_shepherd.md#Temperament
+  hit@2   what colors do boxers come in                        -> boxer.md#Health
+  hit@1   do shetland sheepdogs bark a lot                     -> shetland_sheepdog.md#Temperament
+recall@5 = 1.000   MRR = 0.897
+report -> eval_report.json
+..........                                                               [100%]
+============================== warnings summary ===============================
+C:\Users\ngocv\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\ngocv\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+C:\Users\ngocv\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\langsmith\_internal\_beta_decorator.py:70: 13 warnings
+  C:\Users\ngocv\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\langsmith\_internal\_beta_decorator.py:70: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+    if asyncio.iscoroutinefunction(func):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+10 passed, 14 warnings in 14.82s
+DONE=0

@@ -14,8 +14,8 @@ from classifier import LABEL_TO_SLUG, Prediction, DOG_RANGE  # noqa: E402
 
 def test_corpus_shape():
     parents = build_index()
-    # 23 breeds x 6 sections = 138 parents, each with >=1 child
-    assert len(parents) == 138, len(parents)
+    # full corpus: 117 breed docs x 6 sections = 702 parents, each with >=1 child
+    assert len(parents) == 702, len(parents)
     assert all(p.children for p in parents)
     sections = {p.section for p in parents}
     assert sections == {"Overview", "Temperament", "Health",
@@ -63,10 +63,9 @@ def test_label_to_slug_mapping():
     slugs = {p.breed for p in parents}
     mapped = {s for s in LABEL_TO_SLUG.values() if s}
     assert mapped <= slugs, mapped - slugs
-    # M7 coverage-gate precondition: unmapped labels exist as dog classes
-    # and must yield slug None (Prediction.slug property covers the rest)
+    # M7 coverage-gate precondition: every dog label maps to a real doc
     for label in ("malinois", "chow", "papillon"):
-        assert label not in LABEL_TO_SLUG or LABEL_TO_SLUG[label] is None
+        assert label in LABEL_TO_SLUG and LABEL_TO_SLUG[label] in slugs
 
 
 def test_retriever_confidence_gate():
@@ -76,7 +75,7 @@ def test_retriever_confidence_gate():
 
     class FakeEncoder:
         """Deterministic toy embeddings via one-hot directions:
-        texts containing 'pug' -> e1, 'france' -> e2, anything else -> e3.
+        'pug' -> e1, 'quantum' -> e2, anything else -> e3.
         Cosine is direction-only, so orthogonal buckets score 0."""
 
         def encode(self, texts, return_dense=True, return_sparse=True,
@@ -84,7 +83,7 @@ def test_retriever_confidence_gate():
             out = {"dense_vecs": [], "lexical_weights": [], "colbert_vecs": []}
             for t in texts:
                 low = t.lower()
-                dim = 1 if "pug" in low else (2 if "france" in low else 3)
+                dim = 1 if "pug" in low else (2 if "quantum" in low else 3)
                 vec = np.zeros(8)
                 vec[dim] = 1.0
                 out["dense_vecs"].append(vec)
@@ -95,10 +94,14 @@ def test_retriever_confidence_gate():
 
     ret_mod.get_encoder = lambda: FakeEncoder()
     r = ret_mod.BreedRetriever()
+    # pug doc exists in the full corpus; a 'pug' query shares its e1 bucket
+    # with pug children (headers contain 'pug') -> cosine 1.0 above the floor
     results, diag = r.search_with_confidence("tell me about the pug", top_k=3)
-    assert diag == "ok"
-    results, diag = r.search_with_confidence("what is the capital of France?", top_k=3)
-    assert diag == "off_topic"
+    assert diag == "ok", diag
+    # 'quantum' appears in no corpus doc (checked: zero children contain it)
+    # -> orthogonal to every child -> below the floor -> off_topic
+    results, diag = r.search_with_confidence("explain quantum entanglement", top_k=3)
+    assert diag == "off_topic", diag
 
 
 def test_generation_retry_and_error():

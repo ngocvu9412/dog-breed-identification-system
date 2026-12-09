@@ -1,0 +1,37 @@
+{
+  "affenpinscher": {
+    "title": "File:Affenpinscher.jpg",
+    "file": "images/affenpinscher.jpg",
+    "license": "GPL",
+    "artist": "unknown",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAffenpinscher.jpg"
+  },
+  "afghan_hound": {
+    "title": "File:Dog heart (Afghan Hound).jpg",
+    "file": "images/afghan_hound.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADog_heart_%28Afghan_Hound%29.jpg"
+  },
+  "airedale_terrier": {
+    "title": "File:Airedale terrier head, Josselin 01.jpg",
+    "file": "images/airedale_terrier.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Amélie Tsaag Valren",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAiredale_terrier_head%2C_Josselin_01.jpg"
+  },
+  "american_staffordshire": {
+    "title": "File:AMERICAN STAFFORDSHIRE TERRIER, Zican’s Bz Ez Dragon (24208348891).2.jpg",
+    "file": "images/american_staffordshire.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Svenska Mässan from Sweden",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAMERICAN_STAFFORDSHIRE_TERRIER%2C_Zican%E2%80%99s_Bz_Ez_Dragon_%2824208348891%29.2.jpg"
+  },
+  "appenzeller": {
+    "title": "File:Appenzeller Sennenhund-.JPG",
+    "file": "images/appenzeller.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Rosa-Maria Rinkl",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAppenzeller_Sennenhund-.JPG"
+  }
+}
