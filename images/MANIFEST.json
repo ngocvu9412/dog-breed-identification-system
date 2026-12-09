@@ -6,13 +6,6 @@
     "artist": "unknown",
     "source": "https://commons.wikimedia.org/wiki/File%3AAffenpinscher.jpg"
   },
-  "afghan_hound": {
-    "title": "File:Dog heart (Afghan Hound).jpg",
-    "file": "images/afghan_hound.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva",
-    "source": "https://commons.wikimedia.org/wiki/File%3ADog_heart_%28Afghan_Hound%29.jpg"
-  },
   "airedale_terrier": {
     "title": "File:Airedale terrier head, Josselin 01.jpg",
     "file": "images/airedale_terrier.jpg",
@@ -33,5 +26,796 @@
     "license": "CC BY-SA 4.0",
     "artist": "Rosa-Maria Rinkl",
     "source": "https://commons.wikimedia.org/wiki/File%3AAppenzeller_Sennenhund-.JPG"
+  },
+  "australian_shepherd": {
+    "title": "File:Australian Shepherd blue merle.jpg",
+    "file": "images/australian_shepherd.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Canarian",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAustralian_Shepherd_blue_merle.jpg"
+  },
+  "australian_terrier": {
+    "title": "File:Australian Terrier 002 U.jpg",
+    "file": "images/australian_terrier.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Lilly M",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAustralian_Terrier_002_U.jpg"
+  },
+  "basenji": {
+    "title": "File:2008-05-01 a Basenji 03.jpg",
+    "file": "images/basenji.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Niko Herlin",
+    "source": "https://commons.wikimedia.org/wiki/File%3A2008-05-01_a_Basenji_03.jpg"
+  },
+  "basset_hound": {
+    "title": "File:The Basset Hound, Thingwall 2019.jpg",
+    "file": "images/basset_hound.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Rodhullandemu",
+    "source": "https://commons.wikimedia.org/wiki/File%3AThe_Basset_Hound%2C_Thingwall_2019.jpg"
+  },
+  "beagle": {
+    "title": "File:PAT Beagle.jpg",
+    "file": "images/beagle.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Train2104",
+    "source": "https://commons.wikimedia.org/wiki/File%3APAT_Beagle.jpg"
+  },
+  "bedlington_terrier": {
+    "title": "File:Bedlington Terriers.jpg",
+    "file": "images/bedlington_terrier.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Elf at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABedlington_Terriers.jpg"
+  },
+  "bernese_mountain": {
+    "title": "File:2-BerneseMountainDogInGrass.jpg",
+    "file": "images/bernese_mountain.jpg",
+    "license": "CC BY 4.0",
+    "artist": "FriendlyToaster",
+    "source": "https://commons.wikimedia.org/wiki/File%3A2-BerneseMountainDogInGrass.jpg"
+  },
+  "black_tan_coonhound": {
+    "title": "File:Black and Tan Coonhound.jpg",
+    "file": "images/black_tan_coonhound.jpg",
+    "license": "CC BY-SA 2.5",
+    "artist": "Steffen Heinz (Caronna)",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABlack_and_Tan_Coonhound.jpg"
+  },
+  "bloodhound": {
+    "title": "File:Perro de San Huberto.jpg",
+    "file": "images/bloodhound.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Mary Bloom, American Kennel Club",
+    "source": "https://commons.wikimedia.org/wiki/File%3APerro_de_San_Huberto.jpg"
+  },
+  "bluetick_coonhound": {
+    "title": "File:BluetickCoonhound.jpg",
+    "file": "images/bluetick_coonhound.jpg",
+    "license": "Public domain",
+    "artist": "unknown",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABluetickCoonhound.jpg"
+  },
+  "border_collie": {
+    "title": "File:Border-Collie-tri-colour-face-1.jpg",
+    "file": "images/border_collie.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Kreuzschnabel",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABorder-Collie-tri-colour-face-1.jpg"
+  },
+  "border_terrier": {
+    "title": "File:Border Terriër.JPG",
+    "file": "images/border_terrier.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Floris16",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABorder_Terri%C3%ABr.JPG"
+  },
+  "borzoi": {
+    "title": "File:Borzoi white & brindle 1.jpg",
+    "file": "images/borzoi.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Canarian",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABorzoi_white_%26_brindle_1.jpg"
+  },
+  "boston_terrier": {
+    "title": "File:BOSTON TERRIER, Vingårdens Essi von Richards (23995273800).2.jpg",
+    "file": "images/boston_terrier.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Svenska Mässan from Sweden",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABOSTON_TERRIER%2C_Ving%C3%A5rdens_Essi_von_Richards_%2823995273800%29.2.jpg"
+  },
+  "bouvier": {
+    "title": "File:Bouvier.JPG",
+    "file": "images/bouvier.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Basco at Dutch Wikipedia\n\n(Original text: annekedirven@tiscali.nl)",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABouvier.JPG"
+  },
+  "boxer": {
+    "title": "File:Beijing Castle Boxer Rebellion 1900 FINAL.jpg",
+    "file": "images/boxer.jpg",
+    "license": "Public domain",
+    "artist": "Kasai Torajirō",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABeijing_Castle_Boxer_Rebellion_1900_FINAL.jpg"
+  },
+  "briard": {
+    "title": "File:Briard fauve.JPG",
+    "file": "images/briard.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Birgit Balzer, Deutschland (uploaded by Caronna 17:00, 10 Feb 2005 (UTC))",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABriard_fauve.JPG"
+  },
+  "brittany": {
+    "title": "File:Brittany Spaniel Lincoln.jpg",
+    "file": "images/brittany.jpg",
+    "license": "CC BY 2.0",
+    "artist": "John Blyberg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABrittany_Spaniel_Lincoln.jpg"
+  },
+  "brussels_griffon": {
+    "title": "File:Griffon Bruxellois 2008.png",
+    "file": "images/brussels_griffon.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "User:Dan9186",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGriffon_Bruxellois_2008.png"
+  },
+  "bull_mastiff": {
+    "title": "File:Bullmastiff in Riga 4.JPG",
+    "file": "images/bull_mastiff.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Томасина",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABullmastiff_in_Riga_4.JPG"
+  },
+  "cairn_terrier": {
+    "title": "File:Cairn Terrier 2024.jpg",
+    "file": "images/cairn_terrier.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Kaylsexton",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACairn_Terrier_2024.jpg"
+  },
+  "cardigan_corgi": {
+    "title": "File:Fawn and white Welsh Corgi puppy standing on rear legs and sticking out the tongue.jpg",
+    "file": "images/cardigan_corgi.jpg",
+    "license": "CC0",
+    "artist": "Huoadg5888Minor edits made by Subsidiary account",
+    "source": "https://commons.wikimedia.org/wiki/File%3AFawn_and_white_Welsh_Corgi_puppy_standing_on_rear_legs_and_sticking_out_the_tongue.jpg"
+  },
+  "cavalier": {
+    "title": "File:Dog In The Grass.jpg",
+    "file": "images/cavalier.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Filip B",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADog_In_The_Grass.jpg"
+  },
+  "chesapeake_bay_retriever": {
+    "title": "File:Chesapeake Bay Retriever1.jpg",
+    "file": "images/chesapeake_bay_retriever.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Original uploader was Keith Rousseau at en.wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File%3AChesapeake_Bay_Retriever1.jpg"
+  },
+  "chow": {
+    "title": "File:01 Chow Chow.jpg",
+    "file": "images/chow.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Prayitno/more than 2.5 millions views: thank you!",
+    "source": "https://commons.wikimedia.org/wiki/File%3A01_Chow_Chow.jpg"
+  },
+  "clumber_spaniel": {
+    "title": "File:Clumber spaniel 767.jpg",
+    "file": "images/clumber_spaniel.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Pleple2000",
+    "source": "https://commons.wikimedia.org/wiki/File%3AClumber_spaniel_767.jpg"
+  },
+  "cocker_spaniel": {
+    "title": "File:Cocker spaniel angielski zlotyy.jpg",
+    "file": "images/cocker_spaniel.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Pleple2000",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACocker_spaniel_angielski_zlotyy.jpg"
+  },
+  "collie": {
+    "title": "File:Collie, bobtail.jpg",
+    "file": "images/collie.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Biodiversity Heritage Library",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACollie%2C_bobtail.jpg"
+  },
+  "curly_coated_retriever": {
+    "title": "File:Curly Coated Retriever.jpg",
+    "file": "images/curly_coated_retriever.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "unknown",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACurly_Coated_Retriever.jpg"
+  },
+  "dachshund": {
+    "title": "File:Teckel - 39.jpg",
+    "file": "images/dachshund.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Another one of my pictures:\n\n\n\nThis photograph was taken by Medium69 (William Crochot) and released under the license stated below. You are free to use it for any purpose as long as you credit the author (William Crochot), the Source (Wikimedia Commons) and the license (CC-BY-SA 4.0) in close relation to the image.\n\n\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source RAW. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATeckel_-_39.jpg"
+  },
+  "dalmatian": {
+    "title": "File:Dalmatian fetching a stick.jpg",
+    "file": "images/dalmatian.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Lucasbosch",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADalmatian_fetching_a_stick.jpg"
+  },
+  "dandie_dinmont": {
+    "title": "File:Dandie Dinmont Terrier 600.jpg",
+    "file": "images/dandie_dinmont.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "en:User:Sannse",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADandie_Dinmont_Terrier_600.jpg"
+  },
+  "english_foxhound": {
+    "title": "File:English foxhound.jpg",
+    "file": "images/english_foxhound.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Canarian",
+    "source": "https://commons.wikimedia.org/wiki/File%3AEnglish_foxhound.jpg"
+  },
+  "english_setter": {
+    "title": "File:English Setter R 01.JPG",
+    "file": "images/english_setter.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Lilly M\n\nreal name: Małgorzata Miłaszewska",
+    "source": "https://commons.wikimedia.org/wiki/File%3AEnglish_Setter_R_01.JPG"
+  },
+  "english_springer": {
+    "title": "File:English Springer Spaniel after swimming.jpg",
+    "file": "images/english_springer.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "travelmouse",
+    "source": "https://commons.wikimedia.org/wiki/File%3AEnglish_Springer_Spaniel_after_swimming.jpg"
+  },
+  "english_toy_terrier": {
+    "title": "File:English Toy Terrier 600 01.jpg",
+    "file": "images/english_toy_terrier.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "sannse (contrast by Pleple2000)",
+    "source": "https://commons.wikimedia.org/wiki/File%3AEnglish_Toy_Terrier_600_01.jpg"
+  },
+  "entlebucher": {
+    "title": "File:Entlebucher sennenhond.jpg",
+    "file": "images/entlebucher.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Entlebucher",
+    "source": "https://commons.wikimedia.org/wiki/File%3AEntlebucher_sennenhond.jpg"
+  },
+  "flat_coated_retriever": {
+    "title": "File:Flat Coated Retriever - black.jpg",
+    "file": "images/flat_coated_retriever.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Gunnandreassen",
+    "source": "https://commons.wikimedia.org/wiki/File%3AFlat_Coated_Retriever_-_black.jpg"
+  },
+  "french_bulldog": {
+    "title": "File:Two French bulldogs swimming in life jackets.jpg",
+    "file": "images/french_bulldog.jpg",
+    "license": "CC0",
+    "artist": "W.carter",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATwo_French_bulldogs_swimming_in_life_jackets.jpg"
+  },
+  "german_shepherd": {
+    "title": "File:German Shepherd dog. “Canis lupus familiaris”.jpg",
+    "file": "images/german_shepherd.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva edited by Rodrigo Tetsuo Argenton",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGerman_Shepherd_dog._%E2%80%9CCanis_lupus_familiaris%E2%80%9D.jpg"
+  },
+  "german_shorthaired_pointer": {
+    "title": "File:Курцхаар.jpg",
+    "file": "images/german_shorthaired_pointer.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Горбунова М.С.",
+    "source": "https://commons.wikimedia.org/wiki/File%3A%D0%9A%D1%83%D1%80%D1%86%D1%85%D0%B0%D0%B0%D1%80.jpg"
+  },
+  "giant_schnauzer": {
+    "title": "File:Bvdb-riesen schnauzer.jpg",
+    "file": "images/giant_schnauzer.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Bonnie van den Born, http://www.bonfoto.nl",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABvdb-riesen_schnauzer.jpg"
+  },
+  "golden_retriever": {
+    "title": "File:Dülmen, Hausdülmen, Golden Retriever -- 2022 -- 5945.jpg",
+    "file": "images/golden_retriever.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Dietmar Rabich",
+    "source": "https://commons.wikimedia.org/wiki/File%3AD%C3%BClmen%2C_Hausd%C3%BClmen%2C_Golden_Retriever_--_2022_--_5945.jpg"
+  },
+  "gordon_setter": {
+    "title": "File:Gordon Setter Teef.jpg",
+    "file": "images/gordon_setter.jpg",
+    "license": "CC BY 3.0",
+    "artist": "R. Arkesteyn",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGordon_Setter_Teef.jpg"
+  },
+  "great_pyrenees": {
+    "title": "File:Armand de Montlezun (1841-1914) Bacalum Pyrénées.jpg",
+    "file": "images/great_pyrenees.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Didier Descouens",
+    "source": "https://commons.wikimedia.org/wiki/File%3AArmand_de_Montlezun_%281841-1914%29_Bacalum_Pyr%C3%A9n%C3%A9es.jpg"
+  },
+  "greater_swiss": {
+    "title": "File:Greater Swiss Mountain Dog 2018.jpg",
+    "file": "images/greater_swiss.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Canarian",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGreater_Swiss_Mountain_Dog_2018.jpg"
+  },
+  "groenendael": {
+    "title": "File:European Groenendael male.jpg",
+    "file": "images/groenendael.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Nachoferreyra",
+    "source": "https://commons.wikimedia.org/wiki/File%3AEuropean_Groenendael_male.jpg"
+  },
+  "ibizan_hound": {
+    "title": "File:Podenco z ibizy 645.jpg",
+    "file": "images/ibizan_hound.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Jan Eduard, corrected by Pleple2000",
+    "source": "https://commons.wikimedia.org/wiki/File%3APodenco_z_ibizy_645.jpg"
+  },
+  "irish_setter": {
+    "title": "File:Irish setter - İrlanda setteri, Adana 2016-10-30 01-2.jpg",
+    "file": "images/irish_setter.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Zeynel Cebeci",
+    "source": "https://commons.wikimedia.org/wiki/File%3AIrish_setter_-_%C4%B0rlanda_setteri%2C_Adana_2016-10-30_01-2.jpg"
+  },
+  "irish_terrier": {
+    "title": "File:Irish Terrier im Winter P1050503.jpg",
+    "file": "images/irish_terrier.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Goldmull",
+    "source": "https://commons.wikimedia.org/wiki/File%3AIrish_Terrier_im_Winter_P1050503.jpg"
+  },
+  "irish_water_spaniel": {
+    "title": "File:Irlandzki spaniel wodny 676.jpg",
+    "file": "images/irish_water_spaniel.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Pleple2000",
+    "source": "https://commons.wikimedia.org/wiki/File%3AIrlandzki_spaniel_wodny_676.jpg"
+  },
+  "irish_wolfhound": {
+    "title": "File:(2) Irish Wolfhound 4.jpg",
+    "file": "images/irish_wolfhound.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Dux",
+    "source": "https://commons.wikimedia.org/wiki/File%3A%282%29_Irish_Wolfhound_4.jpg"
+  },
+  "italian_greyhound": {
+    "title": "File:Italian Greyhound (1).jpg",
+    "file": "images/italian_greyhound.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Tamanoeconomico",
+    "source": "https://commons.wikimedia.org/wiki/File%3AItalian_Greyhound_%281%29.jpg"
+  },
+  "japanese_chin": {
+    "title": "File:Japanese Chin adult.jpg",
+    "file": "images/japanese_chin.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "en:User:Trysha",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJapanese_Chin_adult.jpg"
+  },
+  "keeshond": {
+    "title": "File:Keeshond Majic standing cropped.jpg",
+    "file": "images/keeshond.jpg",
+    "license": "CC BY 2.0",
+    "artist": "dancing with wolves",
+    "source": "https://commons.wikimedia.org/wiki/File%3AKeeshond_Majic_standing_cropped.jpg"
+  },
+  "kelpie": {
+    "title": "File:Australian Kelpie chocolate brown.jpg",
+    "file": "images/kelpie.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Canarian",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAustralian_Kelpie_chocolate_brown.jpg"
+  },
+  "kerry_blue_terrier": {
+    "title": "File:Kerry Blue Terrier.jpg",
+    "file": "images/kerry_blue_terrier.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "artist": "Peter Kumpert, Germany",
+    "source": "https://commons.wikimedia.org/wiki/File%3AKerry_Blue_Terrier.jpg"
+  },
+  "komondor": {
+    "title": "File:Komondor dog breed.jpg",
+    "file": "images/komondor.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Wiki.awal",
+    "source": "https://commons.wikimedia.org/wiki/File%3AKomondor_dog_breed.jpg"
+  },
+  "kuvasz": {
+    "title": "File:2-kuvasz.jpg",
+    "file": "images/kuvasz.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Czimbalmos.de",
+    "source": "https://commons.wikimedia.org/wiki/File%3A2-kuvasz.jpg"
+  },
+  "labrador_retriever": {
+    "title": "File:Labrador Retriever - Yellow.JPG",
+    "file": "images/labrador_retriever.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Skansken",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALabrador_Retriever_-_Yellow.JPG"
+  },
+  "lakeland_terrier": {
+    "title": "File:Lakeland Terrier.jpg",
+    "file": "images/lakeland_terrier.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "sannse",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALakeland_Terrier.jpg"
+  },
+  "leonberger": {
+    "title": "File:Leonberger głowa40tt.jpg",
+    "file": "images/leonberger.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Pleple2000",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALeonberger_g%C5%82owa40tt.jpg"
+  },
+  "lhasa_apso": {
+    "title": "File:Lhasa Apso golden.jpg",
+    "file": "images/lhasa_apso.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Canarian",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALhasa_Apso_golden.jpg"
+  },
+  "malamute": {
+    "title": "File:Alaskan Malamute R Bartz.jpg",
+    "file": "images/malamute.jpg",
+    "license": "CC BY-SA 2.5",
+    "artist": "Richard Bartz",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAlaskan_Malamute_R_Bartz.jpg"
+  },
+  "malinois": {
+    "title": "File:Mini Poodle Pup Belgian Malinois Mysore Apr23 R16 07313.jpg",
+    "file": "images/malinois.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.\n\n\n\nPlease do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMini_Poodle_Pup_Belgian_Malinois_Mysore_Apr23_R16_07313.jpg"
+  },
+  "maltese": {
+    "title": "File:Maltese language origin as cropped from English Wikipedia.jpg",
+    "file": "images/maltese.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Ashashyou",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMaltese_language_origin_as_cropped_from_English_Wikipedia.jpg"
+  },
+  "miniature_pinscher": {
+    "title": "File:Miniature Pinscher looking out of a window.jpg",
+    "file": "images/miniature_pinscher.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Matthew T Rader",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMiniature_Pinscher_looking_out_of_a_window.jpg"
+  },
+  "miniature_schnauzer": {
+    "title": "File:Świerklaniec biały sznaucer miniatura 12.06.2010 pl.jpg",
+    "file": "images/miniature_schnauzer.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Pleple2000",
+    "source": "https://commons.wikimedia.org/wiki/File%3A%C5%9Awierklaniec_bia%C5%82y_sznaucer_miniatura_12.06.2010_pl.jpg"
+  },
+  "norfolk_terrier": {
+    "title": "File:Norfolk terriër, Bruno, 9 weken oud- 2014-01-15 16-16.jpg",
+    "file": "images/norfolk_terrier.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "User:ArwindKoendan",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANorfolk_terri%C3%ABr%2C_Bruno%2C_9_weken_oud-_2014-01-15_16-16.jpg"
+  },
+  "norwegian_elkhound": {
+    "title": "File:Norwegian Elkhound.jpg",
+    "file": "images/norwegian_elkhound.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Sannse",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANorwegian_Elkhound.jpg"
+  },
+  "norwich_terrier": {
+    "title": "File:Norwich Terrier dans un trou creusé.jpg",
+    "file": "images/norwich_terrier.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Gamma Corvi",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANorwich_Terrier_dans_un_trou_creus%C3%A9.jpg"
+  },
+  "old_english_sheepdog": {
+    "title": "File:Old english sheepdog Ch Bobbyclown's Dare for More.jpg",
+    "file": "images/old_english_sheepdog.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Photo taken by Harald Urnes, Norway",
+    "source": "https://commons.wikimedia.org/wiki/File%3AOld_english_sheepdog_Ch_Bobbyclown%27s_Dare_for_More.jpg"
+  },
+  "otterhound": {
+    "title": "File:Two otterhounds.jpg",
+    "file": "images/otterhound.jpg",
+    "license": "Public domain",
+    "artist": "No machine-readable author provided. Machinecha~commonswiki assumed (based on copyright claims).",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATwo_otterhounds.jpg"
+  },
+  "papillon": {
+    "title": "File:Papillon Logo.png",
+    "file": "images/papillon.jpg",
+    "license": "Public domain",
+    "artist": "Sony Pictures",
+    "source": "https://commons.wikimedia.org/wiki/File%3APapillon_Logo.png"
+  },
+  "pekingese": {
+    "title": "File:1AKC Pekingese Dog Show 2011.jpg",
+    "file": "images/pekingese.jpg",
+    "license": "CC BY 2.0",
+    "artist": "SheltieBoy",
+    "source": "https://commons.wikimedia.org/wiki/File%3A1AKC_Pekingese_Dog_Show_2011.jpg"
+  },
+  "pembroke_corgi": {
+    "title": "File:Fawn and white Welsh Corgi puppy standing on rear legs and sticking out the tongue.jpg",
+    "file": "images/pembroke_corgi.jpg",
+    "license": "CC0",
+    "artist": "Huoadg5888Minor edits made by Subsidiary account",
+    "source": "https://commons.wikimedia.org/wiki/File%3AFawn_and_white_Welsh_Corgi_puppy_standing_on_rear_legs_and_sticking_out_the_tongue.jpg"
+  },
+  "pomeranian": {
+    "title": "File:Pomeranian orange-sable Coco.jpg",
+    "file": "images/pomeranian.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Rob Hanson",
+    "source": "https://commons.wikimedia.org/wiki/File%3APomeranian_orange-sable_Coco.jpg"
+  },
+  "poodle": {
+    "title": "File:Toy Poodle wearing clothes in Tokyo.jpg",
+    "file": "images/poodle.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Basile Morin",
+    "source": "https://commons.wikimedia.org/wiki/File%3AToy_Poodle_wearing_clothes_in_Tokyo.jpg"
+  },
+  "pug": {
+    "title": "File:SRB PUG.jpeg",
+    "file": "images/pug.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Alexander Krüger",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASRB_PUG.jpeg"
+  },
+  "redbone_coonhound": {
+    "title": "File:Memphis the Redbone Coonhound (7 Nov 2004).jpg",
+    "file": "images/redbone_coonhound.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "The original uploader was Arlawson at English Wikipedia.",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMemphis_the_Redbone_Coonhound_%287_Nov_2004%29.jpg"
+  },
+  "rhodesian_ridgeback": {
+    "title": "File:Rhodesian Ridgeback (6 years).jpg",
+    "file": "images/rhodesian_ridgeback.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Jérémy Toma",
+    "source": "https://commons.wikimedia.org/wiki/File%3ARhodesian_Ridgeback_%286_years%29.jpg"
+  },
+  "rottweiler": {
+    "title": "File:Rottweiler puppy -21603071920.jpg",
+    "file": "images/rottweiler.jpg",
+    "license": "CC0",
+    "artist": "Vlaaitje",
+    "source": "https://commons.wikimedia.org/wiki/File%3ARottweiler_puppy_-21603071920.jpg"
+  },
+  "saint_bernard": {
+    "title": "File:Bourg-Saint-Bernard - ÉgliseSaint-Bernard -Exterieur.jpg",
+    "file": "images/saint_bernard.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Didier Descouens",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABourg-Saint-Bernard_-_%C3%89gliseSaint-Bernard_-Exterieur.jpg"
+  },
+  "saluki": {
+    "title": "File:Chart perski ucho 098i.jpg",
+    "file": "images/saluki.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Pleple2000",
+    "source": "https://commons.wikimedia.org/wiki/File%3AChart_perski_ucho_098i.jpg"
+  },
+  "samoyed": {
+    "title": "File:Samoyed dog two year old female dllu.jpg",
+    "file": "images/samoyed.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Dllu",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASamoyed_dog_two_year_old_female_dllu.jpg"
+  },
+  "schipperke": {
+    "title": "File:Schipperke0001.jpg",
+    "file": "images/schipperke.jpg",
+    "license": "Public domain",
+    "artist": "No machine-readable author provided. 鏑木對馬守 assumed (based on copyright claims).",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASchipperke0001.jpg"
+  },
+  "scottish_deerhound": {
+    "title": "File:Deerhound 305.jpg",
+    "file": "images/scottish_deerhound.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "No machine-readable author provided. Pleple2000 assumed (based on copyright claims).",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADeerhound_305.jpg"
+  },
+  "scottish_terrier": {
+    "title": "File:Blossom and Laysha.jpg",
+    "file": "images/scottish_terrier.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Carlos Valenzuela",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABlossom_and_Laysha.jpg"
+  },
+  "sealyham_terrier": {
+    "title": "File:Sealyham terrier.JPG",
+    "file": "images/sealyham_terrier.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Tuomas Palonen",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASealyham_terrier.JPG"
+  },
+  "shetland_sheepdog": {
+    "title": "File:Blue Merle Shetland Sheepdog.jpg",
+    "file": "images/shetland_sheepdog.jpg",
+    "license": "CC0",
+    "artist": "Frightenedhamsterr",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABlue_Merle_Shetland_Sheepdog.jpg"
+  },
+  "shih_tzu": {
+    "title": "File:Shih Tzu portrait show dog.jpg",
+    "file": "images/shih_tzu.jpg",
+    "license": "CC BY 2.0",
+    "artist": "danny O.",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShih_Tzu_portrait_show_dog.jpg"
+  },
+  "siberian_husky": {
+    "title": "File:Inzell 2017 Kat A1 ZBYSZEK Kunert -9513.jpg",
+    "file": "images/siberian_husky.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Isiwal",
+    "source": "https://commons.wikimedia.org/wiki/File%3AInzell_2017_Kat_A1_ZBYSZEK_Kunert_-9513.jpg"
+  },
+  "silky_terrier": {
+    "title": "File:02 Australian Silky Terrier, Zack, spring 2012.jpg",
+    "file": "images/silky_terrier.jpg",
+    "license": "CC BY 2.0",
+    "artist": "island silks",
+    "source": "https://commons.wikimedia.org/wiki/File%3A02_Australian_Silky_Terrier%2C_Zack%2C_spring_2012.jpg"
+  },
+  "soft_coated_wheaten": {
+    "title": "File:Soft Coated Wheaten Terrier 600.jpg",
+    "file": "images/soft_coated_wheaten.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "sannse",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASoft_Coated_Wheaten_Terrier_600.jpg"
+  },
+  "staffordshire_bull_terrier": {
+    "title": "File:Staffordshire-bull-terrier-white-2748733.jpg",
+    "file": "images/staffordshire_bull_terrier.jpg",
+    "license": "CC0",
+    "artist": "Public Domain - no attribution required",
+    "source": "https://commons.wikimedia.org/wiki/File%3AStaffordshire-bull-terrier-white-2748733.jpg"
+  },
+  "sussex_spaniel": {
+    "title": "File:Sussex spaniel t43.jpg",
+    "file": "images/sussex_spaniel.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Pleple2000",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASussex_spaniel_t43.jpg"
+  },
+  "tibetan_mastiff": {
+    "title": "File:Tibetan Mastiff Тибетский Мастиф 02.jpg",
+    "file": "images/tibetan_mastiff.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Alexandr frolov",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATibetan_Mastiff_%D0%A2%D0%B8%D0%B1%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%9C%D0%B0%D1%81%D1%82%D0%B8%D1%84_02.jpg"
+  },
+  "tibetan_terrier": {
+    "title": "File:Tibetan Terrier Image 001.jpg",
+    "file": "images/tibetan_terrier.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Flickr user skaty222",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATibetan_Terrier_Image_001.jpg"
+  },
+  "treeing_walker": {
+    "title": "File:Treeing-walker-coonhound-standing.jpg",
+    "file": "images/treeing_walker.jpg",
+    "license": "Public domain",
+    "artist": "Kingkong954",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATreeing-walker-coonhound-standing.jpg"
+  },
+  "vizsla": {
+    "title": "File:Magyar Vizsla sc000221f6.jpg",
+    "file": "images/vizsla.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Ribax",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMagyar_Vizsla_sc000221f6.jpg"
+  },
+  "weimaraner": {
+    "title": "File:Weimaraner Amigo.jpg",
+    "file": "images/weimaraner.jpg",
+    "license": "Public domain",
+    "artist": "Alexander Gratz",
+    "source": "https://commons.wikimedia.org/wiki/File%3AWeimaraner_Amigo.jpg"
+  },
+  "welsh_springer": {
+    "title": "File:Welsh Springer Spaniel 1.jpg",
+    "file": "images/welsh_springer.jpg",
+    "license": "CC0",
+    "artist": "Udo Tjalsma",
+    "source": "https://commons.wikimedia.org/wiki/File%3AWelsh_Springer_Spaniel_1.jpg"
+  },
+  "west_highland_white": {
+    "title": "File:West Highland White Terrier lying on lawn May 2023.jpg",
+    "file": "images/west_highland_white.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Dominic Nelson",
+    "source": "https://commons.wikimedia.org/wiki/File%3AWest_Highland_White_Terrier_lying_on_lawn_May_2023.jpg"
+  },
+  "whippet": {
+    "title": "File:Fireworks Whippets.jpg",
+    "file": "images/whippet.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Winky, Vancouver, Canada",
+    "source": "https://commons.wikimedia.org/wiki/File%3AFireworks_Whippets.jpg"
+  },
+  "wire_fox_terrier": {
+    "title": "File:Wire fox terrier portrait 01.jpg",
+    "file": "images/wire_fox_terrier.jpg",
+    "license": "CC BY 2.0",
+    "artist": "AHLN",
+    "source": "https://commons.wikimedia.org/wiki/File%3AWire_fox_terrier_portrait_01.jpg"
+  },
+  "xoloitzcuintli": {
+    "title": "File:Dog-shaped jar-ETHAM 027805-P8190740-gradient.jpg",
+    "file": "images/xoloitzcuintli.jpg",
+    "license": "CC BY-SA 3.0 fr",
+    "artist": "Rama",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADog-shaped_jar-ETHAM_027805-P8190740-gradient.jpg"
+  },
+  "yorkshire_terrier": {
+    "title": "File:Imageyorkie.png",
+    "file": "images/yorkshire_terrier.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Gandalfelrojo2",
+    "source": "https://commons.wikimedia.org/wiki/File%3AImageyorkie.png"
+  },
+  "afghan_hound": {
+    "title": "File:111 AKC Afghan Hound Dog Show 2011.jpg",
+    "file": "images/afghan_hound.jpg",
+    "license": "CC BY 2.0",
+    "artist": "SheltieBoy",
+    "source": "https://commons.wikimedia.org/wiki/File%3A111_AKC_Afghan_Hound_Dog_Show_2011.jpg"
+  },
+  "chihuahua": {
+    "title": "File:Chihuahua dog portrait.jpg",
+    "file": "images/chihuahua.jpg",
+    "license": "CC BY 2.0",
+    "artist": "tanakawho",
+    "source": "https://commons.wikimedia.org/wiki/File%3AChihuahua_dog_portrait.jpg"
+  },
+  "dobermann": {
+    "title": "File:Dobermann dog. “Canis lupus familiaris”.jpg",
+    "file": "images/dobermann.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva, edited by Rodrigo Tetsuo Argenton",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADobermann_dog._%E2%80%9CCanis_lupus_familiaris%E2%80%9D.jpg"
+  },
+  "standard_schnauzer": {
+    "title": "File:Schnauzer moyen Bilbo.JPG",
+    "file": "images/standard_schnauzer.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Arthur Pons",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASchnauzer_moyen_Bilbo.JPG"
+  },
+  "newfoundland": {
+    "title": "File:Bewicks-newfoundland.jpg",
+    "file": "images/newfoundland.jpg",
+    "license": "Public domain",
+    "artist": "Thomas Bewick",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABewicks-newfoundland.jpg"
+  },
+  "great_dane": {
+    "title": "File:Great Dane.jpg",
+    "file": "images/great_dane.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Dühring Fotografie",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGreat_Dane.jpg"
   }
 }

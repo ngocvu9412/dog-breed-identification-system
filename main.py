@@ -42,6 +42,10 @@ def run(image=None, ask=None, top_k=5, candidates=3):
             breed_slug = None
         else:
             print(f"identified: {top1.label} -> {breed_slug}")
+            img = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                               "images", breed_slug + ".jpg")
+            if os.path.exists(img):
+                print(f"breed photo: {img}")
         print()
 
     # retrieve + generate if there is a question
