@@ -25,9 +25,12 @@ environment (glm-5.3 via https://ollama.com/v1).
 - `classifier.py` — MobileNetV3-large ImageNet, dog classes 151-268, one
   cached model load. All 118 dog labels map to corpus slugs (poodle
   varieties share one doc; 'Eskimo dog' -> siberian_husky).
-- `corpus_gen.py` + `corpus_gen_extra.py` + `docs/` — 117 breed docs
-  (every ImageNet dog class), fixed sections (Overview / Temperament /
-  Health / Grooming / Exercise / Fun facts).
+- `breed_data_part1/2/3.py` — documentary-depth breed data (117 breeds,
+  10 structured fields each: history, appearance, temperament, health,
+  grooming, exercise, living-with, facts; ~65,000 words total).
+- `corpus_gen_v2.py` + `docs/` — 117 breed docs (every ImageNet dog class)
+  with 9 fixed sections: Overview / History / Appearance / Temperament /
+  Health / Grooming / Exercise / Living with / Fun facts.
 - `fetch_images.py` + `images/` — one CC-licensed Commons photo per
   breed; `images/MANIFEST.json` records license, artist, and source URL
   for every image. Refetch any missing breed with `python fetch_images.py`.
@@ -37,7 +40,7 @@ environment (glm-5.3 via https://ollama.com/v1).
 - `retriever.py` — BGE-M3 dense+sparse+colbert, per-row min-max fusion
   0.4/0.2/0.4, search children, return parents; `breed=` filter restricts
   to the identified dog's docs; dense-cosine confidence floor (0.53,
-  recalibrated for the 702-child corpus) gates off-topic queries.
+  recalibrated for the growing corpus) gates off-topic queries.
 - `generator.py` — glm-5.3 chat with numbered context blocks; answers must
   cite [n]; abstains when the context does not answer; retries with
   exponential backoff, raises GenerationError on persistent failure.
@@ -53,7 +56,7 @@ environment (glm-5.3 via https://ollama.com/v1).
 - Classifier: 5 Wikipedia breed photos, 4/5 top-1 (husky top-2 behind the
   husky-type 'Eskimo dog' class), all predictions in the dog range.
 - Retrieval: recall@5 = 1.000, MRR = 0.897 on the 20-gold set over the
-  full 117-breed corpus (702 sections).
+  full 117-breed documentary corpus (1053 sections).
 - Generation: faithfulness 1.000 (20/20 gold facts present in answers).
 - Failure behavior (eval7 negative set): off-topic abstention 1.00 (5/5),
   missing-breed coverage gate, generation-down degrades to raw docs,

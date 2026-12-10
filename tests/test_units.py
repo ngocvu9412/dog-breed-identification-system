@@ -14,12 +14,14 @@ from classifier import LABEL_TO_SLUG, Prediction, DOG_RANGE  # noqa: E402
 
 def test_corpus_shape():
     parents = build_index()
-    # full corpus: 117 breed docs x 6 sections = 702 parents, each with >=1 child
-    assert len(parents) == 702, len(parents)
+    # documentary corpus v2: 117 breed docs x 9 sections = 1053 parents,
+    # each with >=1 child
+    assert len(parents) == 1053, len(parents)
     assert all(p.children for p in parents)
     sections = {p.section for p in parents}
-    assert sections == {"Overview", "Temperament", "Health",
-                         "Grooming", "Exercise", "Fun facts"}
+    assert sections == {"Overview", "History", "Appearance", "Temperament",
+                       "Health", "Grooming", "Exercise", "Living with",
+                       "Fun facts"}
 
 
 def test_children_carry_context_header():
